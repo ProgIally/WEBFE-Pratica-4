@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Salve Corações Inundados — Início</title>
+    <meta
+      name="description"
+      content="Salve Corações Inundados: apoio a pessoas afetadas por desabamentos e inundações. Voluntariado, doações e transparência."
+    />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("sci_theme");
+          if (t === "dark") document.documentElement.classList.add("dark-mode");
+          if (t === "high-contrast")
+            document.documentElement.classList.add("high-contrast-mode");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Ir para o conteúdo</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-content">
+        <div
+          class="brand"
+          style="display: flex; align-items: center; gap: 12px"
+        >
+          <a
+            href="#home"
+            class="logo"
+            aria-label="Salve Corações Inundados — Início"
+          >
+            <picture>
+              <source srcset="assets/images/logo.webp" type="image/webp" />
+              <img
+                src="assets/images/logo.png"
+                alt="Logotipo Salve Corações Inundados"
+                width="220"
+                height="auto"
+              />
+            </picture>
+          </a>
+
+          <div class="theme-controls" aria-hidden="false">
+            <button
+              id="btn-theme"
+              class="btn btn-ghost"
+              aria-label="Alternar modo claro/escuro"
+              title="Alternar modo claro/escuro"
+            >
+              🌙
+            </button>
+            <button
+              id="btn-contrast"
+              class="btn btn-ghost"
+              aria-label="Alternar alto contraste"
+              title="Alternar alto contraste"
+            >
+              ⚫
+            </button>
+          </div>
+        </div>
+
+        <nav
+          class="navbar"
+          id="navbar"
+          aria-label="Principal"
+          role="navigation"
+        >
+          <ul class="nav-links" role="menubar">
+            <li role="none">
+              <a role="menuitem" href="#home" class="nav-link" data-route
+                >Início</a
+              >
+            </li>
+            <li role="none">
+              <a role="menuitem" href="#projetos" class="nav-link" data-route
+                >Projetos</a
+              >
+            </li>
+            <li role="none">
+              <a role="menuitem" href="#cadastro" class="nav-link" data-route
+                >Doar / Cadastrar</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="container" role="main" tabindex="-1"></main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>
+          &copy; <span id="ano"></span> Salve Corações Inundados · Contato:
+          <a href="mailto:SCI@gmail.com">SCI@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+
+    <div
+      id="modal-backdrop"
+      class="modal-backdrop"
+      aria-hidden="true"
+      aria-hidden="true"
+    >
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        tabindex="-1"
+      >
+        <h3 id="modal-title">Obrigado!</h3>
+        <p id="modal-text">
+          Recebemos seu formulário. Entraremos em contato em breve.
+        </p>
+        <p><button class="btn btn-primary" data-modal-close>Fechar</button></p>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+
+    <script>
+      document.getElementById("ano").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
